@@ -16,7 +16,7 @@ I want people to build on my work while I keep a say in which AI companies use i
 | Share a fork or an application that imports the work | License the covered whole under VNAC. Include the license and existing notices, and identify your changes. Independent programs can share a repository or communicate over a standard API. |
 | Prepare training or evaluation data | Do not knowingly supply Anthropic with the work or covered materials such as embeddings and synthetic examples, even through intermediaries. |
 
-Claude Code remains prohibited even with another model. The [FAQ](FAQ.md) explains tool routing, linking, distribution and the one-time remedy for an accidental breach.
+Claude Code, and any other coding agent developed or released by or specifically for Anthropic, remain prohibited even with another model. The [FAQ](FAQ.md) explains tool routing, linking, distribution and the one-time remedy for an accidental breach.
 
 ## Apply VNAC to your work
 
@@ -30,4 +30,4 @@ Claude Code remains prohibited even with another model. The [FAQ](FAQ.md) explai
 - **Anthropic crawlers.** Merge the [crawler rules](examples/robots.txt) into `/robots.txt` on a site you control. A file in a GitHub repository cannot set rules for github.com.
 - **Site-wide text and data mining.** Deploy [this example](examples/tdmrep.json) at `/.well-known/tdmrep.json` only if you want to signal a rights reservation to **all** participating mining agents across the site. For an Anthropic-only policy, omit this file. See the [TDM Reservation Protocol](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/#sec-tdm-file).
 
-VNAC is a custom **source-available** license. Its exclusions conflict with the [Open Source Definition](https://opensource.org/osd), particularly section 5. The [English license text](LICENSE) sets the terms. This project expresses a licensing position and offers no legal advice.
+VNAC is a custom **source-available** license. Its exclusions conflict with the [Open Source Definition](https://opensource.org/osd), particularly sections 5 and 6. The [English license text](LICENSE) sets the terms. This project publishes the license text and supporting guidance, and does not provide legal advice.

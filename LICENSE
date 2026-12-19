@@ -83,8 +83,10 @@ Covered Work or Covered AI Materials:
 
   (a) a Prohibited Model, including via an API, local deployment, proxy,
       Amazon Bedrock, Google Cloud Vertex AI or any other provider;
-  (b) Claude Code in any form, including its CLI, SDK, editor integrations
-      and hosted interfaces, even when configured with a different model.
+  (b) Claude Code, or any other coding agent developed or released by or
+      specifically for an Excluded Entity, in any form, including its CLI,
+      SDK, editor integrations and hosted interfaces, even when configured
+      with a different model.
 
 This condition covers prompts, file uploads, background indexing, automated
 reviews, agents, model routing and fallback calls. For other tools, the

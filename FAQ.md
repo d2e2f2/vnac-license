@@ -10,7 +10,7 @@ Yes, provided the service does not pass covered material to a prohibited model o
 
 ### What if Claude Code uses a different model?
 
-Claude Code itself is excluded. Pointing it at another model does not change that. Conversely, Claude remains excluded behind another client, a cloud provider or a proxy. Installing a tool or using it on unrelated work is fine.
+Claude Code, as well as any other coding agent developed or released by or specifically for Anthropic, is excluded. Pointing it at another model does not change that. Conversely, Claude remains excluded behind another client, a cloud provider or a proxy. Installing a tool or using it on unrelated work is fine.
 
 ### Can an Anthropic employee contribute privately?
 
@@ -44,7 +44,7 @@ Stop the processing and affected use immediately. Disable the route, request rem
 
 ### 给 Claude Code 换一个模型行吗？
 
-Claude Code 本身在禁用范围内，换模型也一样。反过来，通过其他客户端、云平台或代理调用 Claude 处理作品也受禁。仅安装工具或用它处理无关项目不受影响。
+Claude Code 以及由 Anthropic 开发、发布或专为其定制的其他编程代理本身都在禁用范围内，换模型也一样。反过来，通过其他客户端、云平台或代理调用 Claude 处理作品也受禁。仅安装工具或用它处理无关项目不受影响。
 
 ### Anthropic 员工可以以个人身份贡献吗？
 

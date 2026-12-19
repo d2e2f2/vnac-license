@@ -35,11 +35,16 @@ jobs:
           failed = False
 
           bot_email = re.compile(
-              r"noreply@anthropic\.com|(?:[0-9]+\+)?claude\[bot\]@users\.noreply\.github\.com", re.I
+              r"(?:noreply|claude(?:[-._][a-z0-9-]+)?)@anthropic\.com"
+              r"|(?:[0-9]+\+)?claude\[bot\]@users\.noreply\.github\.com", re.I
+          )
+          claude_name = re.compile(
+              r"claude(?:\s+(?:code|opus|sonnet|haiku|instant)(?:\b.*)?|\[bot\])", re.I
           )
           banner = re.compile(
-              r"(?:🤖\ufe0f?\s*)?generated (?:with|by) "
-              r"(?:claude(?: code)?|\[claude(?: code)?\]\([^)\s]+\))[.!]?", re.I
+              r"(?:🤖\ufe0f?\s*)?generated (?:with|by)\s+"
+              r"(?:claude(?: code)?|\[claude(?: code)?\]\([^)\s]+\))"
+              r"(?:\s*(?:\([^)\n]+\)|(?:using|via|on)\s+[^\n.!?]+))?[.!]?", re.I
           )
           coauthor = re.compile(r"co-authored-by:([^<>]*)(?:<([^<>]+)>)?", re.I)
           disclosure = re.compile(
@@ -57,7 +62,7 @@ jobs:
                           fence = None
                       continue
                   marker = re.match(r"`{3,}|~{3,}", line)
-                  if marker:
+                  if marker and not (marker[0][0] == "`" and "`" in line[marker.end():]):
                       fence = marker[0]
                       continue
                   if raw.startswith(("    ", "\t")) or re.match(r">|(?:[-*+]\s*)?\[[ xX]\]", line):
@@ -73,9 +78,10 @@ jobs:
                   if trailer:
                       name, email = (value.strip().casefold() for value in trailer.groups(""))
                       strong |= bool(bot_email.fullmatch(email) or
-                                     name in ("claude code", "claude[bot]") or
+                                     claude_name.fullmatch(name) or
                                      (name == "claude" and not email))
-                  strong |= bool(banner.fullmatch(line))
+                  clean = re.sub(r"^(?:[-*+]\s+)", "", line).strip("*_~ \t")
+                  strong |= bool(banner.fullmatch(clean))
                   hint |= bool(disclosure.search(line))
               if strong:
                   print(f"::error::{source} contains a Claude attribution. Manual review required.")
