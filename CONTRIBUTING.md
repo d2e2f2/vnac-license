@@ -1,0 +1,17 @@
+# Contributing
+
+For wording changes, describe the situation a reader would face and how the proposed text resolves it. Keep [the template](VNAC-1.2.txt) and [the repository license](LICENSE) identical except for the copyright line. Update both language editions of the guidance when the meaning changes.
+
+## Before submitting
+
+- Submit on your own behalf or for an eligible organization. You must have the right to license your contribution under VNAC-1.2.
+- Keep project material and your submission out of Claude and Claude Code, including automated indexing, routing, review and generation of commit or pull request text. Other tools are welcome under [sections 3 and 4](LICENSE).
+- Preserve existing notices and identify the changes you made. By submitting a contribution, you offer the rights you control under VNAC-1.2.
+
+## How attribution review works
+
+The [Claude attribution check](.github/workflows/no-claude.yml) looks at commit author and committer email addresses, commit messages, and pull request titles and descriptions. It does not inspect file contents. On a new branch or when the previous tip is unavailable, it checks the commits listed in the push event and the branch tip.
+
+A recognized tool signature or bot address fails the check and calls for human review. A possible disclosure of assistance produces a warning. A check result alone cannot establish whether the license was followed. If flagged in error, explain the context in the pull request so a maintainer can review it. Do not remove truthful attribution.
+
+A failed check cannot undo a push. Maintainers can require **Claude attribution** in branch rules to block merging while the check fails.

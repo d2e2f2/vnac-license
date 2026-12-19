@@ -1,0 +1,124 @@
+name: VNAC attribution review
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  attribution:
+    name: Claude attribution
+    if: github.event_name == 'pull_request' || !github.event.deleted
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Review commit metadata and pull request text
+        shell: bash
+        run: |
+          python3 -I - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          from pathlib import Path
+
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+          pr = event.get("pull_request")
+          failed = False
+
+          bot_email = re.compile(
+              r"noreply@anthropic\.com|(?:[0-9]+\+)?claude\[bot\]@users\.noreply\.github\.com", re.I
+          )
+          banner = re.compile(
+              r"(?:🤖\ufe0f?\s*)?generated (?:with|by) "
+              r"(?:claude(?: code)?|\[claude(?: code)?\]\([^)\s]+\))[.!]?", re.I
+          )
+          coauthor = re.compile(r"co-authored-by:([^<>]*)(?:<([^<>]+)>)?", re.I)
+          disclosure = re.compile(
+              r"\b(?:i|we) (?:have )?used claude\b|^(?:assisted by|generated with) claude\b"
+              r"|(?:我|我们)(?:使用|用)了?\s*Claude\b", re.I
+          )
+
+          def prose(text):
+              # Ignore Markdown examples, quoted replies and checklist items.
+              fence = None
+              for raw in re.sub(r"<!--.*?-->", "", text, flags=re.S).splitlines():
+                  line = raw.strip()
+                  if fence:
+                      if line.startswith(fence) and not line.strip(fence[0]):
+                          fence = None
+                      continue
+                  marker = re.match(r"`{3,}|~{3,}", line)
+                  if marker:
+                      fence = marker[0]
+                      continue
+                  if raw.startswith(("    ", "\t")) or re.match(r">|(?:[-*+]\s*)?\[[ xX]\]", line):
+                      continue
+                  yield line
+
+          def review(source, text, *emails):
+              global failed
+              strong = any(bot_email.fullmatch(email) for email in emails)
+              hint = False
+              for line in prose(text):
+                  trailer = coauthor.fullmatch(line)
+                  if trailer:
+                      name, email = (value.strip().casefold() for value in trailer.groups(""))
+                      strong |= bool(bot_email.fullmatch(email) or
+                                     name in ("claude code", "claude[bot]") or
+                                     (name == "claude" and not email))
+                  strong |= bool(banner.fullmatch(line))
+                  hint |= bool(disclosure.search(line))
+              if strong:
+                  print(f"::error::{source} contains a Claude attribution. Manual review required.")
+                  failed = True
+              elif hint:
+                  print(f"::warning::{source} mentions possible Claude assistance. Please review the context.")
+
+          def sha(value):
+              if not re.fullmatch(r"[0-9a-f]{40}", value):
+                  raise SystemExit("Invalid commit ID in the event.")
+              return value
+
+          def git(*args):
+              return subprocess.check_output(["git", *args], stderr=subprocess.DEVNULL)
+
+          if git("rev-parse", "--is-shallow-repository").strip() != b"false":
+              raise SystemExit("Full commit history is required for attribution review.")
+
+          if pr:
+              review("PR title", pr["title"])
+              review("PR description", pr.get("body") or "")
+              revisions = [sha(pr["base"]["sha"]) + ".." + sha(pr["head"]["sha"])]
+          else:
+              before, after = sha(event["before"]), sha(event["after"])
+              if before != "0" * 40 and subprocess.run(
+                  ["git", "cat-file", "-e", before], stderr=subprocess.DEVNULL
+              ).returncode == 0:
+                  revisions = [before + ".." + after]
+              else:
+                  # New branch or unavailable previous tip. Never walk every ancestor.
+                  ids = [sha(c["id"]) for c in event.get("commits", [])]
+                  if not ids or after not in ids or len(ids) >= 2048:
+                      print("::warning::Push history may be incomplete. Checking the listed commits and branch tip.")
+                  revisions = ["--no-walk", *dict.fromkeys([*ids, after])]
+
+          # Only Git metadata is examined. Never echo contributor-controlled text.
+          data = git("log", "--no-show-signature", "-z", "--format=%H%x00%ae%x00%ce%x00%B",
+                     *revisions, "--").decode("utf-8", errors="replace")
+          fields = iter(data.split("\0")[:-1])
+          count = 0
+          for commit, author, committer, message in zip(fields, fields, fields, fields, strict=True):
+              review("Commit " + sha(commit)[:12], message, author, committer)
+              count += 1
+          print(f"Reviewed metadata for {count} commit(s).")
+          raise SystemExit(int(failed))
+          PY

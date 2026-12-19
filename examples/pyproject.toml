@@ -1,0 +1,5 @@
+[project]
+name = "vnac-example"
+version = "0.1.0"
+license = "LicenseRef-VNAC-1.2"
+license-files = ["LICENSE"]
