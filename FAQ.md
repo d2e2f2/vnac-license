@@ -6,11 +6,11 @@
 
 ### Can I use Codex, ChatGPT, Gemini or DeepSeek?
 
-Yes, provided the service does not pass covered material to a prohibited model or Claude Code, and you do not knowingly supply it to an excluded entity. Check the actual route, including automatic fallback, indexing and review. A model picker that lists Claude is fine. A background call that sends it your source is covered by section 4.
+Yes, provided the service keeps covered material out of all models and coding agents prohibited by [Section 4](LICENSE) and you do not knowingly supply it to an Excluded Entity. Check how the tool routes data during automatic fallback, indexing and review. A model picker that lists Claude is fine. A background call that sends your source to Claude is prohibited.
 
 ### What if Claude Code uses a different model?
 
-Claude Code, as well as any other coding agent developed or released by or specifically for Anthropic, is excluded. Pointing it at another model does not change that. Conversely, Claude remains excluded behind another client, a cloud provider or a proxy. Installing a tool or using it on unrelated work is fine.
+Changing the model does not lift the restriction. Section 4(b) covers Claude Code and any other coding agent developed or released by or specifically for an Excluded Entity, including Anthropic. Claude also remains prohibited behind another client, a cloud provider or a proxy. Installing a tool or using it on unrelated work is fine.
 
 ### Can an Anthropic employee contribute privately?
 
@@ -40,11 +40,11 @@ Stop the processing and affected use immediately. Disable the route, request rem
 
 ### 能用 Codex、ChatGPT、Gemini 或 DeepSeek 吗？
 
-可以。请确认服务没有把受保护材料转交给禁用模型或 Claude Code。如果你知道接收方属于许可排除的主体，就不能向其提供材料。检查工具时要看自动回退、索引和审查实际走哪条路径。模型列表里有 Claude 没关系，后台把源码发给它就会触及第 4 条。
+可以。请确认服务没有把受保护材料交给[第 4 条](LICENSE)禁用的任何模型或编程代理。如果你知道接收方属于许可排除的主体，就不能向其提供材料。检查工具时要看自动回退、索引和审查实际走哪条路径。模型列表里有 Claude 没关系，后台把源码发给它则违反第 4 条。
 
 ### 给 Claude Code 换一个模型行吗？
 
-Claude Code 以及由 Anthropic 开发、发布或专为其定制的其他编程代理本身都在禁用范围内，换模型也一样。反过来，通过其他客户端、云平台或代理调用 Claude 处理作品也受禁。仅安装工具或用它处理无关项目不受影响。
+换模型也不行。第 4(b) 条禁用 Claude Code，也禁用由 Anthropic 等被排除主体开发、发布或专为这些主体定制的其他编程代理。通过其他客户端、云平台或代理调用 Claude 处理作品也受禁。仅安装工具或用它处理无关项目不受影响。
 
 ### Anthropic 员工可以以个人身份贡献吗？
 

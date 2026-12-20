@@ -75,7 +75,7 @@ Publishing to a general audience on an ordinary public repository or website
 does not by itself breach this condition. You are not responsible for an
 unrelated third party's independent collection of that publication.
 
-4. No Claude and no Claude Code
+4. No Claude and No Anthropic Coding Agents
 
 You may not use or cause any of the following to receive, read, index,
 analyze, review, generate changes from or otherwise process any part of a
@@ -136,12 +136,13 @@ of downstream recipients who remain in compliance.
 
 7. Essential conditions and severability
 
-Exclusion of Excluded Entities, the restrictions on Claude and Claude Code,
-and preservation of those conditions on distribution are essential to the
-grant. If an essential condition cannot be enforced for a particular person
-or use, the Contributors intend to withhold the grant for that person or use
-to the fullest extent permitted by law. Other invalid provisions are
-severable. The remaining terms continue to apply wherever lawful.
+The exclusion of Excluded Entities under Section 3, the restrictions on
+models and coding agents under Section 4, and the preservation of those
+conditions on distribution under Section 5 are essential to the grant.
+If an essential condition cannot be enforced for a particular person or use,
+the Contributors intend to withhold the grant for that person or use to the
+fullest extent permitted by law. Other invalid provisions are severable.
+The remaining terms continue to apply wherever lawful.
 
 8. Disclaimer of warranty and limitation of liability
 
