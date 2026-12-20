@@ -48,7 +48,7 @@ You do not breach VNAC merely because an unrelated third party scraped your publ
 
 ### What if my IDE accidentally sent code to Claude?
 
-Stop the processing and affected use immediately. Disable the route, request removal of the transmitted material where possible, and address the effects and risk of recurrence. For a first, unintentional breach concerning that work, section 6 reinstates rights once you complete the remedy within 30 days of discovery or notice, whichever came first. Intentional, repeated or uncured breaches require written permission to resume. A CI flag alone does not establish a breach.
+Stop the processing and affected use immediately. Disable the route, request removal of the transmitted material where possible, and address the effects and risk of recurrence. For a first, unintentional breach concerning that work, Section 6 reinstates rights once you complete the remedy within 30 days of discovery or notice, whichever came first. Intentional, repeated or uncured breaches require written permission to resume. A CI flag alone does not establish a breach.
 
 ### Can I use Claude to check whether I can use Claude?
 
@@ -82,7 +82,7 @@ No. See [Sections 4 and 9](LICENSE).
 
 ### 只让 Claude 改应用里不调用 VNAC 库的部分，可以吗？
 
-应用一旦成为受保护的组合程序，[第 4 条](LICENSE)就适用于其中的每个部分，私下使用也一样。比如，应用导入了一个 VNAC 库来生成报表，即使设置页面完全不读取或调用这个库，也不能把该页面的代码交给 Claude。
+不行。应用一旦成为受保护的组合程序，[第 4 条](LICENSE)就适用于其中的每个部分，私下使用也一样。比如，应用导入了一个 VNAC 库来生成报表，即使设置页面完全不读取或调用这个库，也不能把该页面的代码交给 Claude。
 
 如果你先前独立开发这个页面时没有使用受保护材料，后来集成 VNAC 库不会导致先前的开发行为违规。另一个独立程序仅通过标准 API 与应用通信，也不会因此成为组合程序的一部分。
 
