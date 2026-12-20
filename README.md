@@ -13,7 +13,7 @@ I want people to build on my work while I keep a say in which AI companies use i
 
 | Activity | Terms |
 | --- | --- |
-| Use, change or sell the work | Commercial use is allowed. You can keep changes private. The restrictions still apply. |
+| Use, change or sell the work | VNAC allows private changes and commercial use, including selling binaries without source code. Under [Sections 2 and 5(a)](LICENSE), recipients who follow VNAC may [give away or resell copies of the covered program](FAQ.md#can-i-sell-an-application-keep-a-private-fork-or-ship-only-binaries). |
 | Use an AI assistant | Keep covered material out of Claude and other [prohibited models and agents](LICENSE), including during background indexing and automatic fallback. An unused Claude option is fine. For a first, unintentional breach, [you have 30 days to complete the remedy](FAQ.md#what-if-my-ide-accidentally-sent-code-to-claude). |
 | Share a fork or an application that imports the work | License the covered whole under VNAC. Include the license and existing notices, and identify your changes. Independent programs can share a repository or communicate over a standard API. |
 | Prepare training or evaluation data | Do not knowingly supply Anthropic with the work or covered materials such as embeddings and synthetic examples, even through intermediaries. |
