@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "deny": ["*"]
+  },
+  "includeGitInstructions": false
+}

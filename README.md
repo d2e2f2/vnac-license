@@ -7,7 +7,7 @@
 > Anthropic gets no license. Keep this work out of Claude and Claude Code.
 > Pass those terms on when you share what you build.
 
-I want people to build on my work while I keep a say in which AI companies use it and which tools process it. VNAC carries that choice into forks and combined programs.
+I want people to build on my work while I keep a say in which AI companies use it and which tools process it. VNAC carries that choice into forks and combined programs. [Why single out Anthropic?](FAQ.md#why-single-out-anthropic)
 
 ## What that means in practice
 
@@ -32,8 +32,9 @@ To display the badge, copy this line into your project's root README.
 [![VNAC-1.2: No Claude](https://img.shields.io/badge/VNAC--1.2-No_Claude-B42318)](./LICENSE)
 ```
 
-## Optional checks and site settings
+## Optional safeguards
 
+- **[VNAC Safeguards](examples/safeguards/README.md).** Copy or merge Claude Code settings, short agent notices and SPDX file headers. This repository uses the settings and notices at its root. Their [separate permissions](examples/safeguards/NOTICE) let a restricted tool recognize the policy and stop without granting access to the rest of the project.
 - **Contributions.** The [workflow](.github/workflows/no-claude.yml) flags signatures in commit metadata and pull requests for human review. To gate merges, require the **Claude attribution** status check in your branch rules. See [contributing](CONTRIBUTING.md).
 - **Anthropic crawlers.** Merge the [crawler rules](examples/robots.txt) into `/robots.txt` on a site you control. A file in a GitHub repository cannot set rules for github.com.
 - **Site-wide text and data mining.** Deploy [this example](examples/tdmrep.json) at `/.well-known/tdmrep.json` only if you want to signal a rights reservation to **all** participating mining agents across the site. For an Anthropic-only policy, omit this file. See the [TDM Reservation Protocol](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/#sec-tdm-file).

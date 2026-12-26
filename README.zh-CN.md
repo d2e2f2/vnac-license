@@ -7,7 +7,7 @@
 > 不授权给 Anthropic。禁止用 Claude 或 Claude Code 处理这份作品。
 > 如果你把基于它做出的成果分享出去，请把这些条件一起传下去。
 
-我愿意公开分享自己的作品，也希望保留选择权，决定哪些 AI 公司可以使用它、哪些工具可以处理它。VNAC 把这个选择写进许可证，让它在项目被修改、分叉或集成到其他程序后依然有效。
+我愿意公开分享自己的作品，也希望保留选择权，决定哪些 AI 公司可以使用它、哪些工具可以处理它。VNAC 把这个选择写进许可证，让它在项目被修改、分叉或集成到其他程序后依然有效。[为什么单独点名 Anthropic？](FAQ.md#为什么单独点名-anthropic)
 
 ## 这些条件如何影响你
 
@@ -32,8 +32,9 @@
 [![VNAC-1.2: No Claude](https://img.shields.io/badge/VNAC--1.2-No_Claude-B42318)](./LICENSE)
 ```
 
-## 可选的贡献检查与网站配置
+## 可选的防护措施
 
+- **[VNAC Safeguards](examples/safeguards/README.zh-CN.md)**　按需复制或合并 Claude Code 设置、简短的代理声明和 SPDX 文件头。本仓库根目录已采用这套配置和声明。[单独的使用许可](examples/safeguards/NOTICE)允许受禁工具识别限制并停止，不授予访问其他项目内容的权利。
 - **贡献检查**　[工作流](.github/workflows/no-claude.yml)检查提交信息和拉取请求中的署名线索，交由维护者复核。如果希望检查失败时阻止合并，在分支规则中将 **Claude attribution** 设为必需检查。详见[贡献指南](CONTRIBUTING.md)。
 - **Anthropic 爬虫**　将[爬虫规则](examples/robots.txt)合并到你管理的网站根路径 `/robots.txt`。放在普通 GitHub 仓库里的文件无法替 github.com 制定规则。
 - **全站文本与数据挖掘声明**　仅当你希望向**所有**遵循该协议的采集方声明保留全站数据挖掘权利时，才把[这个示例](examples/tdmrep.json)部署到 `/.well-known/tdmrep.json`。只针对 Anthropic 时请跳过这一步。详见 [TDM 权利保留协议](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/#sec-tdm-file)。

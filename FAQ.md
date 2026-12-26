@@ -50,7 +50,54 @@ You do not breach VNAC merely because an unrelated third party scraped your publ
 
 Stop the processing and affected use immediately. Disable the route, request removal of the transmitted material where possible, and address the effects and risk of recurrence. For a first, unintentional breach concerning that work, Section 6 reinstates rights once you complete the remedy within 30 days of discovery or notice, whichever came first. Intentional, repeated or uncured breaches require written permission to resume. A CI flag alone does not establish a breach.
 
-### Can I use Claude to check whether I can use Claude?
+### Why single out Anthropic?
+
+Two examples from the public record.
+
+- **Where did the books come from?** In *Bartz v. Anthropic*, the court described how Anthropic downloaded millions of copyrighted books from pirate sites. Its [June 2025 ruling](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0.pdf#page=31) found the training use in that case fair but declined to extend that finding to the pirated copies in Anthropic's central library. In July 2026 the court [approved a $1.5 billion class settlement](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0.pdf#page=4).
+- **What users were told.** On [December 18, 2026](https://www.anthropic.com/news/expanding-safeguards-ai-research), Anthropic acknowledged that a safeguard introduced in June had weakened some Claude responses without telling affected users. It said it soon changed the safeguard to show users when it switched to an earlier model.
+
+Anthropic sets terms for using Claude. Authors get to set terms for using their work, too.
+
+### Additional clarifications
+
+#### Why restrict Anthropic's AI research?
+
+We respect [Anthropic's position](https://www.anthropic.com/news/expanding-safeguards-ai-research#what-were-doing) that some AI research capabilities should not be available to everyone.
+
+#### What about Anthropic's internal research models?
+
+We have decided to apply our safeguards equally to public and [internal research models](https://www.anthropic.com/news/expanding-safeguards-ai-research#what-about-our-own-work).
+
+#### May Anthropic keep a copy of this project for archival purposes?
+
+No. We understand it already has [a library](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0.pdf#page=1).
+
+#### Can other AI companies use this project?
+
+Yes, on the [same terms as any other eligible recipient](LICENSE#L42-L55).
+
+We reserve the right to be disappointed in each of them separately.
+
+#### Does VNAC guarantee that Claude will respect it?
+
+No. Neither does a “No Trespassing” sign.
+
+#### Why does a project that bans Claude have a `CLAUDE.md`?
+
+Because a “No Trespassing” sign belongs outside the door.
+
+#### Is Claude allowed to read `CLAUDE.md`?
+
+Yes, to the extent necessary to understand that it should stop reading.
+
+See the [limited permission in NOTICE](examples/safeguards/NOTICE#L24-L34) for [this project's `CLAUDE.md`](CLAUDE.md).
+
+#### What if Claude has already read this FAQ?
+
+Then something went wrong considerably earlier in the process.
+
+#### Can I use Claude to check whether I can use Claude?
 
 No. See [Sections 4 and 9](LICENSE).
 
@@ -102,6 +149,53 @@ No. See [Sections 4 and 9](LICENSE).
 
 立即停止相关处理和使用。关闭发送路径，在可行时请求删除已传材料，合理补救影响并防止重演。针对该作品首次无意违规时，从发现或收到通知之中较早的时间起算，30 天内完成补救即可按第 6 条自动恢复授权。故意、重复或逾期未补救的违规需要书面许可才能恢复使用。一次自动检查报警不足以认定违约。
 
-### 我能用 Claude 来判断自己能不能用 Claude 吗？
+### 为什么单独点名 Anthropic？
+
+有两件事值得记住。
+
+- **书库里的书从哪儿来？** 据 *Bartz 诉 Anthropic* 案的法院记录，Anthropic 从盗版网站下载了数百万本受版权保护的书。法院在 [2025 年 6 月的裁定](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0.pdf#page=31)中认定，本案的模型训练用途属于合理使用，但没有将这一认定延伸到 Anthropic 中央书库里的盗版副本。2026 年 7 月，法院[批准了金额为 15 亿美元的集体诉讼和解协议](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0.pdf#page=4)。
+- **用户知道回答受到了影响吗？** Anthropic 在 [2026 年 12 月 18 日的公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)中承认，当年 6 月上线的一项安全措施降低了 Claude 部分回答的质量，却没有告知受影响的用户。公司称，随后很快改为在切换到早期模型时明确提示用户。
+
+Anthropic 可以给 Claude 的使用定规矩，作者也可以给自己的作品定规矩。
+
+### 补充说明
+
+#### 为什么要限制 Anthropic 的 AI 研究？
+
+我们尊重 [Anthropic 的立场](https://www.anthropic.com/news/expanding-safeguards-ai-research#what-were-doing)，即部分 AI 研究能力不应向所有人开放。
+
+#### Anthropic 的内部研究模型呢？
+
+我们决定对公开模型和[内部研究模型](https://www.anthropic.com/news/expanding-safeguards-ai-research#what-about-our-own-work)一视同仁，执行同样的安全措施。
+
+#### Anthropic 可以出于存档目的保留一份本项目的副本吗？
+
+不可以。据我们了解，它已经有一个[图书馆](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0.pdf#page=1)了。
+
+#### 其他 AI 公司可以使用本项目吗？
+
+可以，须遵守[与其他符合条件的接收者相同的条款](LICENSE#L42-L55)。
+
+我们保留日后分别对它们感到失望的权利。
+
+#### VNAC 能保证 Claude 一定遵守吗？
+
+不能。“禁止入内”的牌子也不能。
+
+#### 一个禁止 Claude 的项目，为什么会有 `CLAUDE.md`？
+
+因为“禁止入内”的牌子应该挂在门外。
+
+#### Claude 可以读取 `CLAUDE.md` 吗？
+
+可以，仅限于理解自己应该停止阅读所必需的范围。
+
+详见 [NOTICE](examples/safeguards/NOTICE#L24-L34) 对[本项目 `CLAUDE.md`](CLAUDE.md) 的有限授权。
+
+#### 如果 Claude 已经读到了这份 FAQ 呢？
+
+那么，事情在相当早的时候就已经出了问题。
+
+#### 我能用 Claude 来判断自己能不能用 Claude 吗？
 
 不能。详见[第 4 条和第 9 条](LICENSE)。

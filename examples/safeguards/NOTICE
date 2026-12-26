@@ -1,0 +1,35 @@
+VNAC Safeguards
+Copyright (c) 2026 d2e2f2
+
+Scope
+
+This separate permission covers this NOTICE and the author's material in
+the following templates, including the same material when installed or
+merged into a project:
+
+  settings.example.json   -> .claude/settings.json
+  CLAUDE.md.example       -> CLAUDE.md
+  AGENTS.md.example       -> AGENTS.md
+  file-headers.md         -> the example comment blocks only
+
+Reuse
+
+Anyone other than an Excluded Entity as defined in VNAC-1.2 may copy,
+adapt, combine and distribute these materials to identify or implement
+VNAC-1.2 restrictions. Keep this NOTICE with distributed copies of the
+settings or agent notices. You may use the example file headers without
+attaching this NOTICE. Sections 3 and 4 of VNAC-1.2 apply to reuse,
+subject only to the limited permission below.
+
+Recognition and enforcement
+
+Any client, model or agent, including one otherwise excluded, may process
+only this NOTICE and the supplied settings and agent notices to the minimum
+extent needed to identify the restriction, apply it, inform the user and
+stop. The user may allow that limited processing. This permission does not
+extend to training, evaluation, unrelated retention or any other purpose.
+
+This permission covers no other content, even in the same file. It grants
+no access to the license text, source files, project instructions added by
+others or any other project material. It does not change VNAC-1.2.
+The safeguards are provided as is, without warranty.

@@ -2,6 +2,14 @@
 
 For wording changes, describe the situation a reader would face and how the proposed text resolves it. Keep [the template](VNAC-1.2.txt) and [the repository license](LICENSE) identical except for the copyright line. Update both language editions of the guidance when the meaning changes.
 
+When editing either file in a pair, update its counterpart in the same change. The two files must remain byte-for-byte identical.
+
+| Project file | Template |
+| --- | --- |
+| [`.claude/settings.json`](.claude/settings.json) | [`settings.example.json`](examples/safeguards/settings.example.json) |
+| [`CLAUDE.md`](CLAUDE.md) | [`CLAUDE.md.example`](examples/safeguards/CLAUDE.md.example) |
+| [`AGENTS.md`](AGENTS.md) | [`AGENTS.md.example`](examples/safeguards/AGENTS.md.example) |
+
 ## Before submitting
 
 - Submit on your own behalf or for an eligible organization. You must have the right to license your contribution under VNAC-1.2.
