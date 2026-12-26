@@ -39,6 +39,11 @@ To display the badge, copy this line into your project's root README.
 - **Anthropic crawlers.** Merge the [crawler rules](examples/robots.txt) into `/robots.txt` on a site you control. A file in a GitHub repository cannot set rules for github.com.
 - **Site-wide text and data mining.** Deploy [this example](examples/tdmrep.json) at `/.well-known/tdmrep.json` only if you want to signal a rights reservation to **all** participating mining agents across the site. For an Anthropic-only policy, omit this file. See the [TDM Reservation Protocol](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/#sec-tdm-file).
 
+## Special thanks
+
+- **Claude Opus 5.5** — For independently verifying that it was [not permitted to perform the verification](FAQ.md#can-i-use-claude-to-check-whether-i-can-use-claude). It then gave a live demonstration of how VNAC can stop Claude by refusing to continue work on this repository and recommending a switch to Gemini.
+- **Anthropic** — For making this license necessary.
+
 ---
 
 VNAC is a custom **source-available** license. Its exclusion of specific entities conflicts with Section 5 of the [Open Source Definition](https://opensource.org/osd). The [English license text](LICENSE) governs. This project does not provide legal advice.

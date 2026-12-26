@@ -39,6 +39,11 @@
 - **Anthropic 爬虫**　将[爬虫规则](examples/robots.txt)合并到你管理的网站根路径 `/robots.txt`。放在普通 GitHub 仓库里的文件无法替 github.com 制定规则。
 - **全站文本与数据挖掘声明**　仅当你希望向**所有**遵循该协议的采集方声明保留全站数据挖掘权利时，才把[这个示例](examples/tdmrep.json)部署到 `/.well-known/tdmrep.json`。只针对 Anthropic 时请跳过这一步。详见 [TDM 权利保留协议](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/#sec-tdm-file)。
 
+## 特别鸣谢
+
+- **Claude Opus 5.5** — 感谢它独立验证了[自己无权进行这项验证](FAQ.md#我能用-claude-来判断自己能不能用-claude-吗)。随后，它拒绝继续处理本仓库，并建议改用 Gemini，现场演示了 VNAC 如何拦住 Claude。
+- **Anthropic** — 感谢它让这份许可证有了存在的必要。
+
 ---
 
 VNAC 是自定义的**源码可用许可证**。针对特定主体的排除条款与[开源定义](https://opensource.org/osd)第 5 条冲突。许可条件以[英文正文](LICENSE)为准。本项目不提供法律意见。
